@@ -47,6 +47,9 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.collection == 'publications' and page.header.teaser %}
+          <img src="{{ page.header.figure | default: page.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ page.header.teaser_alt | escape }}">
+        {% endif %}
         {{ content }}
 
         {% include /components/citations.html

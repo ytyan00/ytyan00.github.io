@@ -1,0 +1,16 @@
+{% assign destination = post.url | relative_url %}
+<article class="publication-entry">
+  <h3 class="publication-entry__title">
+    <a href="{{ post.link | default: destination }}">{{ post.title | escape }}</a>
+    {% if post.link %}<a class="publication-entry__permalink" href="{{ destination }}" aria-label="Publication details for {{ post.title | escape }}"><i class="fa fa-link" aria-hidden="true"></i></a>{% endif %}
+  </h3>
+  <div class="publication-entry__details">
+    {% if post.header.teaser %}
+      <img class="publication-entry__teaser" src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ post.header.teaser_alt | escape }}" loading="lazy">
+    {% endif %}
+    <div>
+      {{ post.excerpt | markdownify }}
+      {% include publication-venue.html paper=post %}
+    </div>
+  </div>
+</article>

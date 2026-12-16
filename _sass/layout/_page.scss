@@ -48,6 +48,37 @@
   font-size: $type-size-4;
 }
 
+.page__content .education-list {
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: clamp(3.5rem, 12vw, 5rem) minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.cv-preview {
+  display: block;
+  width: 100%;
+  height: 75vh;
+  border: 1px solid var(--global-border-color);
+  overflow: auto;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
 .page__content {
 
   h2 {

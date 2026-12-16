@@ -23,12 +23,12 @@ author_profile: true
         <h2>{{ category[1].title }}</h2><hr />
         {% assign title_shown = true %}
       {% endunless %}
-      {% include archive-single.html %}
+      {% include publication-entry.html %}
     {% endfor %}
   {% endfor %}
 {% else %}
   {% for post in papers %}
-    {% include archive-single.html %}
+    {% include publication-entry.html %}
   {% endfor %}
 {% endif %}
 
