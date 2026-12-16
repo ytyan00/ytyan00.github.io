@@ -1,0 +1,5 @@
+{% if include.paper.venue %}
+  {% assign year = include.paper.date | date: "%Y" %}
+  <p><i>{{ include.paper.venue }}</i>, {{ include.paper.publication_year | default: year }}</p>
+{% endif %}
+{% if include.paper.status %}<p>{{ include.paper.status }}</p>{% endif %}
