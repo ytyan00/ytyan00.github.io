@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I’m Yunting Yan, a Ph.D. student in robotics at Cornell University, advised by Malte F. Jung. I study human-robot interaction and robot manipulation. My work includes helping robots estimate when a person needs assistance and coordinating assistive devices for bed-to-wheelchair transfers.
+My name is Yunting Yan. I am a second-year Ph.D. student at Cornell University, where my advisor is [**Prof. Malte F. Jung**](https://mjung.infosci.cornell.edu/). During my master’s studies at Cornell, I worked with [**Prof. Tapomayukh Bhattacharjee**](https://sites.google.com/site/tapomayukh) and [**Prof. Guy Hoffman**](https://www.duffield.cornell.edu/people/guy-hoffman/).
+
+I study human-robot interaction, with a particular interest in how robots can understand and adapt to the changing physical and social dynamics of human interactions. My work spans robotic caregiving and everyday service robotics. Across these settings, I investigate how a robot’s embodiment, behavior, and decision-making can support natural and effective interactions with people.
 
 [Publications]({{ '/publications/' | relative_url }}) · [Curriculum vitae (PDF)]({{ '/files/CV.pdf' | relative_url }})
 
